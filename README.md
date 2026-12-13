@@ -1,8 +1,8 @@
 # GhostPin HUD + SaveVault Time-Machine
 
-[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)
 
-> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/ghostpin-hud-savevault](https://yjynkiaw.itch.io/ghostpin-hud-savevault)  
 > Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 [![GitHub Issues](https://img.shields.io/badge/Feedback_%26_Support-GitHub_Issues-24292F?style=for-the-badge&logo=github)](https://github.com/Aa8601213213/ghostpin-hud-savevault/issues)
@@ -22,7 +22,7 @@ Single-monitor PC gamers face two universal headaches:
 
 **GhostPin HUD + SaveVault** solves both in one **lightweight, portable Win32 utility**—zero Overwolf, zero Electron, zero memory hooks, and a clean **`$5.99` one-time license**.
 
-👉 **[Download GhostPin HUD + SaveVault on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/)**
+👉 **[Download GhostPin HUD + SaveVault on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)**
 
 ---
 
