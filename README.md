@@ -1,8 +1,10 @@
 # GhostPin HUD + SaveVault Time-Machine
 
-[![Get GhostPin on itch.io](https://img.shields.io/badge/Get_GhostPin_on_itch.io-%245.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)
-[![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows_10%2F11_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)
-[![Pure External Win32](https://img.shields.io/badge/Win32_Safe-0_Bytes_Memory_Access-2EA44F?style=for-the-badge)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
+
 [![GitHub Issues](https://img.shields.io/badge/Feedback_%26_Support-GitHub_Issues-24292F?style=for-the-badge&logo=github)](https://github.com/Aa8601213213/ghostpin-hud-savevault/issues)
 
 > **Transparent Click-Through Map Overlay (`Alt+M` / `Alt+X`) + Anti-Cloud-Overwrite Save Backup Time-Machine & No-Admin C-to-D NTFS Junction Mover.**  
@@ -20,7 +22,7 @@ Single-monitor PC gamers face two universal headaches:
 
 **GhostPin HUD + SaveVault** solves both in one **lightweight, portable Win32 utility**—zero Overwolf, zero Electron, zero memory hooks, and a clean **`$5.99` one-time license**.
 
-👉 **[Download GhostPin HUD + SaveVault on itch.io ($5.99 One-Time)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)**
+👉 **[Download GhostPin HUD + SaveVault on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/)**
 
 ---
 
@@ -41,7 +43,7 @@ Single-monitor PC gamers face two universal headaches:
 - Free up C: drive space safely without breaking game paths!
 - Copies your save directory to D: (or any secondary drive), **verifies 100% byte-count parity**, and replaces the original folder with a transparent **NTFS directory junction (`mklink /J`)**—with **no Administrator rights required** and **one-click restore** back to C:.
 
-### 4. Auto Bilingual UI (`EN / 中文` with `F11`)
+### 4. Auto Bilingual UI (`EN / ` with `F11`)
 - Automatically detects your Windows UI language on launch and supports instant `F11` switching between **English** and **Simplified Chinese**.
 
 ---
@@ -74,6 +76,5 @@ Submit requests or bug reports anytime via **[GitHub Issues](https://github.com/
 
 <div align="center">
 
-[![Download GhostPin on itch.io](https://img.shields.io/badge/Download_GhostPin_on_itch.io-%245.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/ghostpin-hud-savevault)
 
 </div>
