@@ -78,3 +78,7 @@ Submit requests or bug reports anytime via **[GitHub Issues](https://github.com/
 
 
 </div>
+
+## What's New in V1.1
+
+- **Top Borderless Windowed Overlay Tip Banner:** Clear reminder banner so your pinned overlay always stays visible over games.
